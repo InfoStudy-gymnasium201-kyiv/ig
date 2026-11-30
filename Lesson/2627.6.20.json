@@ -26,42 +26,42 @@
       },
       "items": [
         {
-          "text": "<html>",
+          "text": "&lt;html&gt;",
           "type": "cat1",
           "icon": "fa-code"
         },
         {
-          "text": "<b>",
+          "text": "&lt;b&gt;",
           "type": "cat2",
           "icon": "fa-bold"
         },
         {
-          "text": "<body>",
+          "text": "&lt;body&gt;",
           "type": "cat1",
           "icon": "fa-file-lines"
         },
         {
-          "text": "<i>",
+          "text": "&lt;i&gt;",
           "type": "cat2",
           "icon": "fa-italic"
         },
         {
-          "text": "<head>",
+          "text": "&lt;head&gt;",
           "type": "cat1",
           "icon": "fa-window-maximize"
         },
         {
-          "text": "<u>",
+          "text": "&lt;u&gt;",
           "type": "cat2",
           "icon": "fa-underline"
         },
         {
-          "text": "<title>",
+          "text": "&lt;title&gt;",
           "type": "cat1",
           "icon": "fa-heading"
         },
         {
-          "text": "<strong>",
+          "text": "&lt;strong&gt;",
           "type": "cat2",
           "icon": "fa-pen-nib"
         }
@@ -104,22 +104,22 @@
       "instruction": "Знайди правильні трійки елементів.",
       "pairs": [
         {
-          "dev": "<a>",
+          "dev": "&lt;a&gt;",
           "meas": "Гіперпосилання на іншу сторінку",
           "icon": "fa-link"
         },
         {
-          "dev": "<img>",
+          "dev": "&lt;img&gt;",
           "meas": "Вставлення зображення на сайт",
           "icon": "fa-image"
         },
         {
-          "dev": "<ul>",
+          "dev": "&lt;ul&gt;",
           "meas": "Створення маркованого списку",
           "icon": "fa-list-ul"
         },
         {
-          "dev": "<p>",
+          "dev": "&lt;p&gt;",
           "meas": "Визначення окремого абзацу",
           "icon": "fa-paragraph"
         }
